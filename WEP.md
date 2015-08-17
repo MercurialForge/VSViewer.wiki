@@ -1,6 +1,6 @@
 ````csharp
 Joint Section
-for number of joints in skeleton
+for number of joints
     0x00 - 0x02 ushort BoneLength
     0x02 - 0x02 // SKIP Padding
     0x04 - 0x01 sbyte ParentID
@@ -28,9 +28,9 @@ for number of vertices (Use groups to calculate total vertices)
 ````csharp
 Polygon Section
 for number of polygons
-    0x00 - 0x01 byte PolygonType
+    0x00 - 0x01 byte PolygonType ($24 = triangle $2C = quad)
     0x01 - 0x01 byte Size
-    0x02 - 0x01 byte BaceFaceMode
+    0x02 - 0x01 byte BaceFaceMode (0x04 => Front, 0x04 => Back)
     0x03 - 0x01 byte// Unknown possible alpha or normal?
     0x04 - 0x02 ushort Vertex1 / 4
     0x06 - 0x02 ushort Vertex2 / 4
