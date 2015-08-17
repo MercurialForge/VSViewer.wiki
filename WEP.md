@@ -10,3 +10,10 @@ for number of joints in skeleton
     0x08 - 0x01 // Unknown
     0x09 - 0x06 // Padding? Always 0?
 ````
+````csharp
+for number of groups
+    // The bone all vertices in the group or weighted too
+    0x00 - 0x02 ushort JointID
+    // the vertices weighted to the bone. The next vertex (if applicable) is the first vertex for the next group.
+    0x02 - 0x02 ushort LastVertex
+````
