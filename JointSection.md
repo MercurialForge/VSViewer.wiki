@@ -10,3 +10,10 @@ for number of joints in skeleton
     0x08 - 0x01 // Unknown
     0x09 - 0x06 // Padding? Always 0?
 ````
+
+## Joint Mode
+Mode, used during animation?
+
+* 0 - 2 normal ?
+* 3 - 6 normal + roll 90 degrees
+* 7 - 255 absolute, different angles
