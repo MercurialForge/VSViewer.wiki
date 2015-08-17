@@ -28,7 +28,7 @@ for number of vertices (Use groups to calculate total vertices)
 ````csharp
 Polygon Section
 for number of polygons
-    0x00 - 0x01 byte PolygonType ($24 = triangle $2C = quad)
+    0x00 - 0x01 byte PolygonType (0x24 = Triangle 0x2C = Quad)
     0x01 - 0x01 byte Size
     0x02 - 0x01 byte BaceFaceMode (0x04 => Front, 0x04 => Back)
     0x03 - 0x01 byte// Unknown possible alpha or normal?
