@@ -1,4 +1,19 @@
 ````csharp
+WEP HEADER (0x50) 80 bytes long
+0x00 - 0x04 ulong Magick "H01."
+0x04 - 0x01 byte NumberOfJoints
+0x05 - 0x01 byte NumberOfGroups
+0x06 - 0x02 ushort NumberOfTriangles
+0x08 - 0x02 ushort NumberOfQuads
+0x0A - 0x02 ushort NumberOfPolygons
+0x0C - 0x04 ulong PointerToTexture
+0x010 - 0x30 // 32 bit alignment padding
+0x40 - 0x04 ulong Relative Pointer to Texture Section
+0x44 - 0x04 ulong Relative Pointer to Group Section
+0x48 - 0x04 ulong Relative Pointer to Vertices Section
+0x4C - 0x04 ulong Relative Pointer to Polygon Section
+````
+````csharp
 Joint Section
 for number of joints
     0x00 - 0x02 ushort BoneLength
