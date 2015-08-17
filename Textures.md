@@ -2,7 +2,7 @@
 
 ***
 
-**Second discovery:** During color palette construction the 16bit color is A1B5G5R5. A1 however is NOT alpha, as mentioned above 0 index is consistently alpha, and the Alpha bit pixels DO NOT align with the alpha of index 0. The alpha bit is assumed to align with something else, but what, is as of yet, unknown... if anything. It could also just be a compression artifact which has no meaning. They may have chosen a B5G5R5 color storage and A1 is padding to map to the nearest 8byte alignment.
+**Second discovery:** During color palette construction the 16bit color is A1B5G5R5. A1 however is NOT alpha, as mentioned above 0 index is consistently alpha, and the Alpha bit pixels DO NOT align with the alpha of index 0. The alpha bit is assumed to align with something else, but what, is as of yet, unknown...
 
 ***
 
