@@ -1,4 +1,5 @@
 ````csharp
+Joint Section
 for number of joints in skeleton
     0x00 - 0x02 ushort BoneLength
     0x02 - 0x02 // SKIP Padding
@@ -11,11 +12,13 @@ for number of joints in skeleton
     0x09 - 0x06 // Padding? Always 0?
 ````
 ````csharp
+Groups Section
 for number of groups
     0x00 - 0x02 ushort JointID
     0x02 - 0x02 ushort LastVertex
 ````
 ````csharp
+Vertices Section
 for number of vertices (Use groups to calculate total vertices)
     0x00 - 0x02 short X
     0x02 - 0x02 short Y
