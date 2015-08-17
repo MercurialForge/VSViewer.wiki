@@ -25,3 +25,25 @@ for number of vertices (Use groups to calculate total vertices)
     0x04 - 0x02 short Z
     0x06 - 0x02 // Skip padding to 8 byte alignment
 ````
+````csharp
+Polygon Section
+for number of polygons
+    0x00 - 0x01 byte PolygonType
+    0x01 - 0x01 byte Size
+    0x02 - 0x01 byte BaceFaceMode
+    0x03 - 0x01 byte// Unknown possible alpha or normal?
+    0x04 - 0x02 ushort Vertex1 / 4
+    0x06 - 0x02 ushort Vertex2 / 4
+    0x08 - 0x02 ushort Vertex3 / 4
+    if PolygonType is Quad
+        0x0A - 0x02 ushort Vertex4 / 4
+    0x0A - 0x01 byte U1
+    0x0B - 0x01 byte V1
+    0x0C - 0x01 byte U2
+    0x0D - 0x01 byte V2
+    0x0E - 0x01 byte U3
+    0x0F - 0x01 byte V3
+    if PolygonType is Quad
+        0x10 - 0x01 byte U4
+        0x11 - 0x01 byte V4
+````
