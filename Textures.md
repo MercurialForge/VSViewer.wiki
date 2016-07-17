@@ -23,4 +23,4 @@ This tends to line most things up but there is still a number of areas showing t
 ***
 
 **Solution:** Handle and Blade. The solution to the weapon palettes is as follows. 
-colorsPerPalette / 3 read from the beginning of the stream is the palette for the handle of the weapon, store this as it will never change (per weapon). The remaining stream contains the color LUTs for 7 different blade types. Create a new palette for each one. Preload each palette\ it with the handle as every weapon requires a handle LUT, again this is the first 1/3 of the LUT (ALWAYS). Now read the remaining 2/3 from the stream and write that into the remaining space of the palette.
+colorsPerPalette / 3 read from the beginning of the stream is the palette for the handle of the weapon, store this as it will never change (per weapon). The remaining stream contains the color LUTs for 7 different blade types. Create a new palette for each one. Preload each palette with the handle, (it's always the first 1/3). Now read the remaining 2/3 from the stream and write that into the remaining space of the palette. You will result in 7 palette for each weapon! Done!
